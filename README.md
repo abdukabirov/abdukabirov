@@ -67,6 +67,8 @@
 
 <h3>GitHub stats</h3>
 <p align="left">
+<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abdukabirov&show_icons=true&locale=en&layout=compact" alt="abdukabirov" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abdukabirov&show_icons=true&locale=en" alt="abdukabirov" /></p>
   <img height="165" alt="GitHub stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=abdukabirov&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&cache_seconds=7200" />
   <img height="165" alt="Top languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abdukabirov&layout=compact&langs_count=6&card_width=320&theme=tokyonight&hide_border=true&border_radius=10&cache_seconds=7200" />
 </p>
