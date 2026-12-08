@@ -2,7 +2,7 @@ name: Update profile stats
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&custom_title=GitHub%20Stats&hide_border=true&border_radius=12&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&ring_color=7aa2f7
+          options: username=${{ github.repository_owner }}&show_icons=true&custom_title=GitHub%20Stats&theme=dark_github&border_radius=8
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -33,7 +33,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&card_width=320&hide_border=true&border_radius=12&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&card_width=320&theme=dark_github&border_radius=8
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
