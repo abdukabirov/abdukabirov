@@ -42,42 +42,10 @@
   <img alt="VS Code" src="https://custom-icon-badges.demolab.com/badge/VS_Code-0078D7?style=flat-square&logo=visualstudiocode&logoColor=white" />
 </p>
 
-<h3>Open source projects</h3>
-<table>
-  <thead align="left">
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th align="center">Stars</th>
-      <th align="center">Forks</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/abdukabirov/XE-Rate"><b>xe-rate</b></a></td>
-      <td>Track live cryptocurrency and currency exchange rates, and convert between currencies, in one Flutter app.</td>
-      <td align="center"><a href="https://github.com/abdukabirov/XE-Rate/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/abdukabirov/XE-Rate?style=flat-square&labelColor=343b41" /></a></td>
-      <td align="center"><a href="https://github.com/abdukabirov/XE-Rate/forks"><img alt="Forks" src="https://img.shields.io/github/forks/abdukabirov/XE-Rate?style=flat-square&labelColor=343b41" /></a></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/abdukabirov/dota2-feed"><b>dota2-feed</b></a></td>
-      <td>Telegram bot that watches tier-1 Dota 2 tournaments and posts match previews and results to a channel as images.</td>
-      <td align="center"><a href="https://github.com/abdukabirov/dota2-feed/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/abdukabirov/dota2-feed?style=flat-square&labelColor=343b41" /></a></td>
-      <td align="center"><a href="https://github.com/abdukabirov/dota2-feed/forks"><img alt="Forks" src="https://img.shields.io/github/forks/abdukabirov/dota2-feed?style=flat-square&labelColor=343b41" /></a></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/abdukabirov/inetlab"><b>inetlab</b></a></td>
-      <td>An interactive guide from a home network to global routing and submarine cables.</td>
-      <td align="center"><a href="https://github.com/abdukabirov/inetlab/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/abdukabirov/inetlab?style=flat-square&labelColor=343b41" /></a></td>
-      <td align="center"><a href="https://github.com/abdukabirov/inetlab/forks"><img alt="Forks" src="https://img.shields.io/github/forks/abdukabirov/inetlab?style=flat-square&labelColor=343b41" /></a></td>
-    </tr>
-  </tbody>
-</table>
-
 <h3>GitHub stats</h3>
 <p align="left">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abdukabirov&show_icons=true&custom_title=GitHub%20Stats&hide_border=true&border_radius=12&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&ring_color=7aa2f7&cache_seconds=7200" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdukabirov&layout=compact&langs_count=6&card_width=320&hide_border=true&border_radius=12&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&cache_seconds=7200" />
+  <img height="165" alt="GitHub stats" src="./profile/stats.svg" />
+  <img height="165" alt="Top languages" src="./profile/top-langs.svg" />
 </p>
 
 <h3>Currently</h3>
